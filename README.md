@@ -1,6 +1,6 @@
 # linkxtr-biopage
 
-Headless branded Link-in-Bio pages with tracked short links (`linkxtr-links`), scannable QR codes (`linkxtr-qrcode`), retargeting pixels, and portable funnel analytics for **Rust** and **Laravel for Rust** (`laravel-rust`), engineered with full [`SPEC.md`](https://github.com/Linkxtr/laravel-biopage/blob/main/SPEC.md) behavioral parity to [`linkxtr/laravel-biopage`](https://github.com/Linkxtr/laravel-biopage).
+Headless branded Link-in-Bio pages with tracked short links (`linkxtr-links`), scannable QR codes (`linkxtr-qrcode`), retargeting pixels, and portable funnel analytics for **Rust** and **Laravel for Rust** (`laravel-rust`), engineered with full [`SPEC.md`](https://github.com/Linkxtr/laravel-biopage/blob/1.x/SPEC.md) behavioral parity to [`linkxtr/laravel-biopage`](https://github.com/Linkxtr/laravel-biopage).
 
 - Repository: [`https://github.com/Linkxtr/linkxtr-biopage`](https://github.com/Linkxtr/linkxtr-biopage)
 - Documentation: [`https://docs.rs/linkxtr-biopage`](https://docs.rs/linkxtr-biopage)
